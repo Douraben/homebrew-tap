@@ -9,4 +9,4 @@ brew tap douraben/tap
 brew install douraben/tap/raben
 ```
 
-> **Status**: Bootstrap formula for `v0.1.0` — SHA-256 digests will be populated automatically once `Douraben/rabenfolio-core` publishes its `v0.1.0` GitHub Release.
+Latest release: [`v0.1.0`](https://github.com/Douraben/rabenfolio-core/releases/tag/v0.1.0)

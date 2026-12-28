@@ -1,5 +1,3 @@
-# Bootstrap formula for v0.1.0: replace SHA-256 placeholders after
-# Douraben/rabenfolio-core v0.1.0 GitHub Release publishes SHA256SUMS.txt.
 class Raben < Formula
   desc "Headless local-first AI-native office MCP engine (Doc .md, Sheet .csv, Deck .html)"
   homepage "https://github.com/Douraben/rabenfolio-core"
@@ -9,14 +7,14 @@ class Raben < Formula
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/Douraben/rabenfolio-core/releases/download/v0.1.0/raben-0.1.0-aarch64-apple-darwin.tar.gz"
-      sha256 "REPLACE_WITH_V0_1_0_MACOS_ARM64_SHA256"
+      sha256 "3d6bfcbcc70f2496aa6efa0206764016c68cf9c41d3cc7f8a704590ca2b0d99a"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
       url "https://github.com/Douraben/rabenfolio-core/releases/download/v0.1.0/raben-0.1.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "REPLACE_WITH_V0_1_0_LINUX_X64_SHA256"
+      sha256 "50cc2938b35a6cc3d84fb635da6db80ea304dae1b503a373e7cce0ecb34d0f88"
     end
   end
 
